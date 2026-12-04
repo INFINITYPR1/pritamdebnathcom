@@ -3,76 +3,186 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pritam Debnath — Interactive Architecture</title>
+  <meta
+    name="description"
+    content="Pritam Debnath — B.Sc. Informatik student at HAW Kiel exploring AI, LLMs, software architecture, algorithms, and interactive systems."
+  />
+  <title>Pritam Debnath — Informatics &amp; Systems</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Top progress hairline -->
-  <div class="scroll-progress-bar" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Stage 1: Sticky Hero with Scroll-Linked Scale & Typography -->
-  <section class="scroll-stage hero-stage" id="heroStage">
-    <div class="sticky-viewport">
-      <div class="hero-content" id="heroContent">
-        <p class="eyebrow">PROTOTYPE 01</p>
-        <h1 class="hero-title">Precision in motion.</h1>
-        <p class="hero-subtitle">Scroll to scrub through geometry, depth, and frame-accurate rendering.</p>
-      </div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Pritam Debnath</a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="siteNav"
+        aria-label="Toggle navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#profile">Technical Profile</a>
+        <a href="#beyond">Beyond Tech</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- Stage 2: Scrubbed Canvas Sequence (120 Frames tied to Scroll Progress) -->
-  <section class="scroll-stage canvas-stage" id="canvasStage">
-    <div class="sticky-viewport">
-      <canvas id="sequenceCanvas" aria-label="Interactive 3D scroll sequence"></canvas>
-
-      <!-- Floating Callouts that fade in/out at specific frame windows -->
-      <div class="callout" data-start="0.08" data-end="0.32" style="top: 22%; left: 10%;">
-        <span class="callout-tag">01 // CORE</span>
-        <h2>Procedural Frame Engine</h2>
-        <p>120 discrete frames mapped directly to normalized scroll progress ($0.0 \rightarrow 1.0$).</p>
+  <main id="top">
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero-inner" id="heroParallax">
+        <p class="eyebrow">B.Sc. INFORMATIK &middot; HAW KIEL</p>
+        <h1 class="hero-title">Pritam Debnath</h1>
+        <p class="hero-lead">
+          Informatics student and aspiring developer focused on understanding how intelligent and
+          software systems work beneath the surface.
+        </p>
+        <p class="hero-interests">
+          Interested in artificial intelligence and machine learning, large language models, software
+          development and architecture, algorithms and computational thinking, automation, data
+          processing, system integration, and the relationship between intelligence, cognition, and
+          technology.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#journey" class="btn btn-ghost">Past, Present &amp; Future</a>
+        </div>
       </div>
+    </section>
 
-      <div class="callout" data-start="0.38" data-end="0.64" style="bottom: 22%; right: 10%;">
-        <span class="callout-tag">02 // LERP</span>
-        <h2>Damped Interpolation</h2>
-        <p>Smooths raw wheel & trackpad steps without fighting native browser scroll inertia.</p>
+    <!-- 2. About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>Mechanisms Over Surface Abstractions</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p>
+              I am pursuing a Bachelor of Science in Informatik at HAW Kiel in Germany. Rather than
+              treating finished tools as black boxes, I like examining the mechanisms, algorithms,
+              and architectural trade-offs that make software and intelligent systems behave the way
+              they do.
+            </p>
+            <p>
+              Alongside my studies, I have professional experience in hospitality. Working closely
+              with people in fast-moving environments taught me accountability, clear communication,
+              adaptability under pressure, and steady teamwork—practical grounding I bring into how
+              I collaborate and solve problems, while my technical focus remains software and
+              intelligent systems.
+            </p>
+          </div>
+
+          <aside class="about-pillars reveal" aria-label="Core areas of interest">
+            <h3>Where My Curiosity Goes</h3>
+            <ul>
+              <li>AI, machine learning &amp; large language models</li>
+              <li>Software architecture, algorithms &amp; system integration</li>
+              <li>Automation, data processing &amp; intelligent workflows</li>
+              <li>Questions linking intelligence, cognition &amp; technology</li>
+            </ul>
+          </aside>
+        </div>
       </div>
+    </section>
 
-      <div class="callout" data-start="0.70" data-end="0.95" style="top: 24%; right: 12%;">
-        <span class="callout-tag">03 // GPU</span>
-        <h2>Compositor-Only Transforms</h2>
-        <p>Zero layout thrashing. Ready to swap with exported Blender or CAD image sequences.</p>
+    <!-- 3. Journey (Past, Present, Future) -->
+    <section class="section section-alt" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 / JOURNEY</p>
+          <h2>Past, Present &amp; Future</h2>
+          <p class="section-sub">
+            A snapshot of where I come from, what I am building and studying today, and the
+            direction I want to grow toward.
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card reveal">
+            <span class="phase-label">PAST</span>
+            <h3>Foundations &amp; Perspective</h3>
+            <p>
+              My path into Informatics has been shaped by formal education, transitioning into the
+              field, and hands-on work in hospitality. Those experiences built discipline,
+              adaptability, and a habit of paying attention to how real-world systems and teams
+              operate day to day.
+            </p>
+          </article>
+
+          <article class="timeline-card reveal">
+            <span class="phase-label">PRESENT</span>
+            <h3>Studying, Building &amp; Experimenting</h3>
+            <p>
+              At HAW Kiel, I am studying B.Sc. Informatik while working on personal software, AI,
+              and interactive projects. My focus right now is learning fundamentals thoroughly,
+              testing ideas through code, and understanding system boundaries through hands-on
+              experimentation.
+            </p>
+          </article>
+
+          <article class="timeline-card reveal">
+            <span class="phase-label">FUTURE</span>
+            <h3>Growth &amp; Deeper Questions</h3>
+            <p>
+              I hope to grow toward AI, machine learning, intelligent systems, automation, and
+              advanced software engineering—gaining real industry experience alongside seasoned
+              developers and contributing to meaningful technical work. I also want to keep exploring
+              deeper questions around AI, cognition, and intelligent behaviour as open areas of
+              study rather than settled answers.
+            </p>
+          </article>
+        </div>
       </div>
+    </section>
 
-      <div class="frame-hud" id="frameHud">FRAME 001 / 120</div>
-    </div>
-  </section>
+    <!-- 4. Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 / CURRENT PROJECTS</p>
+          <h2>Ongoing Personal Projects</h2>
+          <p class="section-sub">
+            Active prototypes and experiments I am building to learn by doing.
+          </p>
+        </div>
 
-  <!-- Stage 3: Pure CSS Scroll-Driven Reveal Grid (No JS Required) -->
-  <section class="specs-section">
-    <div class="specs-header css-scroll-reveal">
-      <p class="eyebrow">ZERO-JS LAYER</p>
-      <h2>Pure CSS <code>view()</code> Timeline</h2>
-      <p>These cards animate straight on the browser compositor using native CSS scroll-driven animations.</p>
-    </div>
-
-    <div class="specs-grid">
-      <article class="spec-card css-scroll-reveal">
-        <h3>60 / 120 FPS</h3>
-        <p>Driven via <code>requestAnimationFrame</code> and <code>transform: translate3d()</code> so main-thread work stays minimal.</p>
-      </article>
-      <article class="spec-card css-scroll-reveal">
-        <h3>Viewport Culling</h3>
-        <p><code>IntersectionObserver</code> suspends canvas rendering the moment the stage leaves the screen.</p>
-      </article>
-      <article class="spec-card css-scroll-reveal">
-        <h3>Drop-In Image Sequence</h3>
-        <p>Swap the procedural renderer with an array of preloaded <code>.webp</code> frames from SolidWorks or Blender.</p>
-      </article>
-    </div>
-  </section>
-
-  <script src="script.js"></script>
-</body>
-</html>
+        <div class="projects-list">
+          <!-- Project 1: Infinity -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <div>
+                <span class="status-pill">Ongoing Project</span>
+                <h3>Infinity — Personal AI Assistant</h3>
+              </div>
+            </div>
+            <p class="project-desc">
+              An evolving personal project exploring how AI assistants and language models can be
+              structured across frontend and backend components, with attention to inter-component
+              communication, input/output handling, and overall assistant architecture.
+            </p>
+            <div class="project-meta">
+              <div>
+                <span class="meta-title">Technologies &amp; Concepts</span>
+                <p>OpenAI models, local models via Ollama, frontend/backend architecture, component communication, I/O handling</p>
+              </div>
+              <div>
+                <span class="meta-title">Direction</span>
+                <p>Exploring how a more capable personal AI assistant can be designed and refined over time.</p>
+              </div>
+            </div>
+            <figure class="diagram-box" aria-label="Infinity architecture overview">
+              <svg viewBox="0 0 680 120"
