@@ -3,14 +3,76 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Site</title>
+  <title>Pritam Debnath — Interactive Architecture</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main>
-    <h1>Hello World</h1>
-    <p>Here is Pritam Debnath. CS Major at HAW Kiel</p>
-  </main>
+  <!-- Top progress hairline -->
+  <div class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Stage 1: Sticky Hero with Scroll-Linked Scale & Typography -->
+  <section class="scroll-stage hero-stage" id="heroStage">
+    <div class="sticky-viewport">
+      <div class="hero-content" id="heroContent">
+        <p class="eyebrow">PROTOTYPE 01</p>
+        <h1 class="hero-title">Precision in motion.</h1>
+        <p class="hero-subtitle">Scroll to scrub through geometry, depth, and frame-accurate rendering.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 2: Scrubbed Canvas Sequence (120 Frames tied to Scroll Progress) -->
+  <section class="scroll-stage canvas-stage" id="canvasStage">
+    <div class="sticky-viewport">
+      <canvas id="sequenceCanvas" aria-label="Interactive 3D scroll sequence"></canvas>
+
+      <!-- Floating Callouts that fade in/out at specific frame windows -->
+      <div class="callout" data-start="0.08" data-end="0.32" style="top: 22%; left: 10%;">
+        <span class="callout-tag">01 // CORE</span>
+        <h2>Procedural Frame Engine</h2>
+        <p>120 discrete frames mapped directly to normalized scroll progress ($0.0 \rightarrow 1.0$).</p>
+      </div>
+
+      <div class="callout" data-start="0.38" data-end="0.64" style="bottom: 22%; right: 10%;">
+        <span class="callout-tag">02 // LERP</span>
+        <h2>Damped Interpolation</h2>
+        <p>Smooths raw wheel & trackpad steps without fighting native browser scroll inertia.</p>
+      </div>
+
+      <div class="callout" data-start="0.70" data-end="0.95" style="top: 24%; right: 12%;">
+        <span class="callout-tag">03 // GPU</span>
+        <h2>Compositor-Only Transforms</h2>
+        <p>Zero layout thrashing. Ready to swap with exported Blender or CAD image sequences.</p>
+      </div>
+
+      <div class="frame-hud" id="frameHud">FRAME 001 / 120</div>
+    </div>
+  </section>
+
+  <!-- Stage 3: Pure CSS Scroll-Driven Reveal Grid (No JS Required) -->
+  <section class="specs-section">
+    <div class="specs-header css-scroll-reveal">
+      <p class="eyebrow">ZERO-JS LAYER</p>
+      <h2>Pure CSS <code>view()</code> Timeline</h2>
+      <p>These cards animate straight on the browser compositor using native CSS scroll-driven animations.</p>
+    </div>
+
+    <div class="specs-grid">
+      <article class="spec-card css-scroll-reveal">
+        <h3>60 / 120 FPS</h3>
+        <p>Driven via <code>requestAnimationFrame</code> and <code>transform: translate3d()</code> so main-thread work stays minimal.</p>
+      </article>
+      <article class="spec-card css-scroll-reveal">
+        <h3>Viewport Culling</h3>
+        <p><code>IntersectionObserver</code> suspends canvas rendering the moment the stage leaves the screen.</p>
+      </article>
+      <article class="spec-card css-scroll-reveal">
+        <h3>Drop-In Image Sequence</h3>
+        <p>Swap the procedural renderer with an array of preloaded <code>.webp</code> frames from SolidWorks or Blender.</p>
+      </article>
+    </div>
+  </section>
+
   <script src="script.js"></script>
 </body>
 </html>
