@@ -1,59 +1,70 @@
 (() => {
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  
-    const progressBar = document.querySelector(".scroll-progress");
-    const heroParallax = document.getElementById("heroParallax");
-    const navToggle = document.getElementById("navToggle");
-    const siteNav = document.getElementById("siteNav");
-  
-    // Mobile navigation toggle
-    if (navToggle && siteNav) {
-      navToggle.addEventListener("click", () => {
-        const isOpen = siteNav.classList.toggle("is-open");
-        navToggle.setAttribute("aria-expanded", String(isOpen));
-      });
-  
-      siteNav.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => {
-          siteNav.classList.remove("is-open");
-          navToggle.setAttribute("aria-expanded", "false");
-        });
-      });
-    }
-  
-    let ticking = false;
-  
-    function updateScrollEffects() {
-      ticking = false;
-  
-      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
-  
-      if (progressBar) {
-        progressBar.style.transform = `scaleX(${progress.toFixed(4)})`;
-      }
-  
-      if (!prefersReducedMotion && heroParallax) {
-        const y = window.scrollY;
-        if (y < window.innerHeight * 1.1) {
-          const offset = Math.min(48, y * 0.14);
-          const opacity = Math.max(0.25, 1 - y / (window.innerHeight * 0.95));
-          heroParallax.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
-          heroParallax.style.opacity = opacity.toFixed(3);
-        }
-      }
-    }
-  
-    window.addEventListener(
-      "scroll",
-      () => {
-        if (!ticking) {
-          window.requestAnimationFrame(updateScrollEffects);
-          ticking = true;
-        }
-      },
-      { passive: true }
+  // Live time in Kiel
+  const timeEl = document.getElementById("kielTime");
+  if (timeEl) {
+    const fmt = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Berlin",
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+    const tick = () => {
+      const now = new Date();
+      timeEl.textContent = fmt.format(now);
+      timeEl.dateTime = now.toISOString();
+    };
+    tick();
+    setInterval(tick, 15000);
+  }
+
+  // Footer year
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // Email is assembled here so simple spam bots can't read it from the HTML
+  const mail = document.getElementById("mailLink");
+  if (mail) {
+    const address = `${mail.dataset.user}@${mail.dataset.domain}`;
+    mail.href = `mailto:${address}`;
+    mail.textContent = address;
+  }
+
+  // X-ray mode: label structural elements with their tag, id and class
+  const LABELLED = "header, nav, main, section, article, figure, footer, h1, h2, h3, dl, ul";
+  const buttons = document.querySelectorAll("[data-xray-toggle]");
+  let labelled = false;
+
+  function labelElements() {
+    document.querySelectorAll(LABELLED).forEach((el) => {
+      let label = el.tagName.toLowerCase();
+      if (el.id) label += `#${el.id}`;
+      const cls = [...el.classList].filter((c) => c !== "wrap")[0];
+      if (cls) label += `.${cls}`;
+      el.dataset.x = `<${label}>`;
+    });
+    labelled = true;
+  }
+
+  function setXray(on) {
+    if (on && !labelled) labelElements();
+    document.documentElement.classList.toggle("xray", on);
+    buttons.forEach((b) => {
+      b.setAttribute("aria-pressed", String(on));
+      b.textContent = on ? "Back to normal" : "See how this page is built";
+    });
+  }
+
+  buttons.forEach((b) => {
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () =>
+      setXray(!document.documentElement.classList.contains("xray"))
     );
-  
-    updateScrollEffects();
-  })();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    const typing = /input|textarea|select/i.test(e.target.tagName) || e.target.isContentEditable;
+    if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === "x" || e.key === "X") {
+      setXray(!document.documentElement.classList.contains("xray"));
+    }
+  });
+})();

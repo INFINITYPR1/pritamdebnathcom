@@ -3,382 +3,221 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Pritam Debnath — B.Sc. Informatik student at HAW Kiel exploring AI, LLMs, software architecture, algorithms, and interactive systems."
-  />
-  <title>Pritam Debnath — Informatics &amp; Systems</title>
+  <title>Pritam Debnath</title>
+  <meta name="description" content="Pritam Debnath, Informatik student at HAW Kiel. Automating with n8n, building a personal AI assistant, and learning how AI works underneath." />
+  <meta name="author" content="Pritam Debnath" />
+  <link rel="canonical" href="https://pritamdebnath.com/" />
+
+  <!-- Link previews (WhatsApp, LinkedIn, Discord …) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pritamdebnath.com/" />
+  <meta property="og:title" content="Pritam Debnath" />
+  <meta property="og:description" content="Informatik student at HAW Kiel. What I'm building and learning." />
+  <meta name="theme-color" content="#e8edf0" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0d1824" media="(prefers-color-scheme: dark)" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1d2e'/%3E%3Ctext x='8' y='23' font-family='Arial,sans-serif' font-weight='700' font-size='19' fill='%23e8edf0'%3EP%3C/text%3E%3Ccircle cx='24' cy='22' r='3' fill='%23d6331f'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">Pritam Debnath</a>
-      <button
-        type="button"
-        class="nav-toggle"
-        id="navToggle"
-        aria-expanded="false"
-        aria-controls="siteNav"
-        aria-label="Toggle navigation"
-      >
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="site-nav" id="siteNav" aria-label="Primary">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="/" class="home">pritamdebnath<span class="dot">.</span>com</a>
+      <nav aria-label="Main">
         <a href="#about">About</a>
-        <a href="#journey">Journey</a>
         <a href="#projects">Projects</a>
-        <a href="#profile">Technical Profile</a>
-        <a href="#beyond">Beyond Tech</a>
+        <a href="#now">Now</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <!-- 1. Hero -->
-    <section class="hero">
-      <div class="container hero-inner" id="heroParallax">
-        <p class="eyebrow">B.Sc. INFORMATIK &middot; HAW KIEL</p>
-        <h1 class="hero-title">Pritam Debnath</h1>
-        <p class="hero-lead">
-          Informatics student and aspiring developer focused on understanding how intelligent and
-          software systems work beneath the surface.
+  <main id="main">
+    <section class="intro wrap">
+      <h1>Pritam Debnath</h1>
+      <p class="lede">
+        I'm in my first semester of Informatik at HAW Kiel. I don't want to just call an AI
+        through an API. I want to know what happens underneath. This site is where I keep
+        track of what I'm building and learning on the way there.
+      </p>
+      <p class="clock" aria-live="off">
+        <span>It's <time id="kielTime">—</time> in Kiel right now.</span>
+        <button type="button" class="xray-btn" data-xray-toggle>See how this page is built</button>
+      </p>
+    </section>
+
+    <section class="block wrap" id="about">
+      <h2>About</h2>
+      <div class="body">
+        <p>
+          In computer science I'm drawn to the layer underneath the tools. Calling an API is easy.
+          I want to know what the model actually does with my prompt, why a system was designed
+          the way it was, and what that design costs.
         </p>
-        <p class="hero-interests">
-          Interested in artificial intelligence and machine learning, large language models, software
-          development and architecture, algorithms and computational thinking, automation, data
-          processing, system integration, and the relationship between intelligence, cognition, and
-          technology.
+        <p>
+          I've also worked in hospitality. Busy shifts teach you things lectures don't: staying calm
+          when several things go wrong at once, saying clearly what you need, and covering for your
+          team. I try to bring the same habits into group projects.
         </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Explore Projects</a>
-          <a href="#journey" class="btn btn-ghost">Past, Present &amp; Future</a>
-        </div>
       </div>
     </section>
 
-    <!-- 2. About -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">01 / ABOUT</p>
-          <h2>Mechanisms Over Surface Abstractions</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-prose reveal">
-            <p>
-              I am pursuing a Bachelor of Science in Informatik at HAW Kiel in Germany. Rather than
-              treating finished tools as black boxes, I like examining the mechanisms, algorithms,
-              and architectural trade-offs that make software and intelligent systems behave the way
-              they do.
-            </p>
-            <p>
-              Alongside my studies, I have professional experience in hospitality. Working closely
-              with people in fast-moving environments taught me accountability, clear communication,
-              adaptability under pressure, and steady teamwork—practical grounding I bring into how
-              I collaborate and solve problems, while my technical focus remains software and
-              intelligent systems.
-            </p>
-          </div>
-
-          <aside class="about-pillars reveal" aria-label="Core areas of interest">
-            <h3>Where My Curiosity Goes</h3>
-            <ul>
-              <li>AI, machine learning &amp; large language models</li>
-              <li>Software architecture, algorithms &amp; system integration</li>
-              <li>Automation, data processing &amp; intelligent workflows</li>
-              <li>Questions linking intelligence, cognition &amp; technology</li>
-            </ul>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Journey (Past, Present, Future) -->
-    <section class="section section-alt" id="journey">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">02 / JOURNEY</p>
-          <h2>Past, Present &amp; Future</h2>
-          <p class="section-sub">
-            A snapshot of where I come from, what I am building and studying today, and the
-            direction I want to grow toward.
-          </p>
-        </div>
-
-        <div class="timeline-grid">
-          <article class="timeline-card reveal">
-            <span class="phase-label">PAST</span>
-            <h3>Foundations &amp; Perspective</h3>
-            <p>
-              My path into Informatics has been shaped by formal education, transitioning into the
-              field, and hands-on work in hospitality. Those experiences built discipline,
-              adaptability, and a habit of paying attention to how real-world systems and teams
-              operate day to day.
-            </p>
-          </article>
-
-          <article class="timeline-card reveal">
-            <span class="phase-label">PRESENT</span>
-            <h3>Studying, Building &amp; Experimenting</h3>
-            <p>
-              At HAW Kiel, I am studying B.Sc. Informatik while working on personal software, AI,
-              and interactive projects. My focus right now is learning fundamentals thoroughly,
-              testing ideas through code, and understanding system boundaries through hands-on
-              experimentation.
-            </p>
-          </article>
-
-          <article class="timeline-card reveal">
-            <span class="phase-label">FUTURE</span>
-            <h3>Growth &amp; Deeper Questions</h3>
-            <p>
-              I hope to grow toward AI, machine learning, intelligent systems, automation, and
-              advanced software engineering—gaining real industry experience alongside seasoned
-              developers and contributing to meaningful technical work. I also want to keep exploring
-              deeper questions around AI, cognition, and intelligent behaviour as open areas of
-              study rather than settled answers.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Projects -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">03 / CURRENT PROJECTS</p>
-          <h2>Ongoing Personal Projects</h2>
-          <p class="section-sub">
-            Active prototypes and experiments I am building to learn by doing.
-          </p>
-        </div>
-
-        <div class="projects-list">
-          <!-- Project 1: Infinity -->
-          <article class="project-card reveal">
-            <div class="project-header">
-              <div>
-                <span class="status-pill">Ongoing Project</span>
-                <h3>Infinity — Personal AI Assistant</h3>
-              </div>
-            </div>
-            <p class="project-desc">
-              An evolving personal project exploring how AI assistants and language models can be
-              structured across frontend and backend components, with attention to inter-component
-              communication, input/output handling, and overall assistant architecture.
-            </p>
-            <div class="project-meta">
-              <div>
-                <span class="meta-title">Technologies &amp; Concepts</span>
-                <p>OpenAI models, local models via Ollama, frontend/backend architecture, component communication, I/O handling</p>
-              </div>
-              <div>
-                <span class="meta-title">Direction</span>
-                <p>Exploring how a more capable personal AI assistant can be designed and refined over time.</p>
-              </div>
-            </div>
-            <figure class="diagram-box" aria-label="Infinity architecture overview">
-              <svg viewBox="0 0 680 120" role="img" aria-label="Input and output flowing through frontend, assistant orchestration, and OpenAI or Ollama models">
-                <rect x="16" y="34" width="128" height="52" rx="10" class="diag-node" />
-                <text x="80" y="64" text-anchor="middle" class="diag-text">Input / Output</text>
-
-                <line x1="144" y1="60" x2="188" y2="60" class="diag-line" />
-
-                <rect x="188" y="34" width="144" height="52" rx="10" class="diag-node" />
-                <text x="260" y="64" text-anchor="middle" class="diag-text">Frontend &amp; Client</text>
-
-                <line x1="332" y1="60" x2="376" y2="60" class="diag-line" />
-
-                <rect x="376" y="34" width="132" height="52" rx="10" class="diag-node diag-accent" />
-                <text x="442" y="64" text-anchor="middle" class="diag-text">Assistant Core</text>
-
-                <line x1="508" y1="46" x2="544" y2="34" class="diag-line" />
-                <line x1="508" y1="74" x2="544" y2="86" class="diag-line" />
-
-                <rect x="544" y="12" width="120" height="38" rx="8" class="diag-node" />
-                <text x="604" y="35" text-anchor="middle" class="diag-subtext">OpenAI Models</text>
-
-                <rect x="544" y="70" width="120" height="38" rx="8" class="diag-node" />
-                <text x="604" y="93" text-anchor="middle" class="diag-subtext">Ollama (Local)</text>
-              </svg>
-            </figure>
-          </article>
-
-          <!-- Project 2: AI Exploration -->
-          <article class="project-card reveal">
-            <div class="project-header">
-              <div>
-                <span class="status-pill">Experimental</span>
-                <h3>AI Exploration</h3>
-              </div>
-            </div>
-            <p class="project-desc">
-              A hands-on sandbox dedicated to understanding artificial intelligence closer to first
-              principles—testing algorithms, probing basic AI architectures, and examining the
-              mechanics behind intelligent systems.
-            </p>
-            <div class="project-meta">
-              <div>
-                <span class="meta-title">Focus</span>
-                <p>Algorithmic experimentation, foundational AI architecture, technical curiosity</p>
-              </div>
-              <div>
-                <span class="meta-title">Role</span>
-                <p>A dedicated space for learning and testing ideas without production constraints.</p>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: Space Shooter — Unreal Engine -->
-          <article class="project-card reveal">
-            <div class="project-header">
-              <div>
-                <span class="status-pill">Interactive System</span>
-                <h3>Space Shooter — Unreal Engine</h3>
-              </div>
-            </div>
-            <p class="project-desc">
-              A game development project in Unreal Engine focused on practical interactive
-              software: player movement, gameplay mechanics, interactive scene elements, and core
-              game logic.
-            </p>
-            <div class="project-meta">
-              <div>
-                <span class="meta-title">Systems</span>
-                <p>Unreal Engine, player movement, gameplay mechanics, interactive elements, game logic</p>
-              </div>
-              <div>
-                <span class="meta-title">Takeaway</span>
-                <p>Applying state, responsiveness, and real-time loop thinking in an interactive environment.</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Technical Profile -->
-    <section class="section section-alt" id="profile">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">04 / TECHNICAL PROFILE</p>
-          <h2>Education, Foundations &amp; Current Exploration</h2>
-          <p class="section-sub">
-            An honest snapshot of what I am studying and working with—no arbitrary scores or
-            inflated labels.
-          </p>
-        </div>
-
-        <div class="profile-grid">
-          <div class="profile-card reveal">
-            <h3>Education</h3>
-            <p class="profile-highlight">B.Sc. Informatik</p>
-            <p class="profile-muted">HAW Kiel &middot; Germany</p>
-          </div>
-
-          <div class="profile-card reveal">
-            <h3>Languages &amp; Concepts</h3>
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>C / C++</li>
-              <li>SQL</li>
-              <li>Programming Fundamentals</li>
-              <li>Software Architecture Concepts</li>
-              <li>AI &amp; LLM Experimentation</li>
-              <li>Unreal Engine</li>
-            </ul>
-          </div>
-
-          <div class="profile-card reveal">
-            <h3>Currently Exploring</h3>
-            <p class="profile-muted small-note">
-              Easy to update in <code>index.html</code> as coursework and side experiments shift:
-            </p>
-            <ul class="tag-list exploring-list" id="currentlyExploring">
-              <li>Local LLM workflows &amp; Ollama</li>
-              <li>System integration &amp; data pipelines</li>
-              <li>Algorithms &amp; software design</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Beyond Technology -->
-    <section class="section" id="beyond">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">05 / BEYOND TECHNOLOGY</p>
-          <h2>Outside the Code</h2>
-          <p class="section-sub">
-            A few things I spend time on away from editors and terminals.
-          </p>
-        </div>
-
-        <div class="interests-grid">
-          <div class="interest-item reveal">
-            <h3>Cars</h3>
-            <p>Appreciating mechanical engineering, design, and how physical machines come together.</p>
-          </div>
-          <div class="interest-item reveal">
-            <h3>Computers</h3>
-            <p>Hardware, system setup, and understanding how software meets physical compute.</p>
-          </div>
-          <div class="interest-item reveal">
-            <h3>Fitness</h3>
-            <p>Consistent physical training and everyday discipline outside of desk hours.</p>
-          </div>
-          <div class="interest-item reveal">
-            <h3>Philosophy</h3>
-            <p>Reflective reading and questions around mind, knowledge, and human agency.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Contact -->
-    <section class="section section-alt" id="contact">
-      <div class="container contact-box reveal">
-        <p class="eyebrow">06 / CONTACT</p>
-        <h2>Get in Touch</h2>
-        <p class="section-sub">
-          Open to thoughtful conversations, learning opportunities, and collaborating on
-          interesting technical problems.
+    <section class="block wrap" id="projects">
+      <h2>Projects</h2>
+      <div class="body">
+        <p class="projects-intro">
+          Three projects, each one level deeper than the last: putting AI into everyday tasks,
+          building a system around a model, and finally trying to understand the model itself.
         </p>
 
-        <div class="contact-links">
-          <a href="mailto:pritamdebnath13845@gmail.com" class="contact-link">
-            <span>Email</span>
-            <span class="link-placeholder">pritamdebnath13845@gmail.com</span>
-          </a>
-          <a href="https://www.linkedin.com/in/debnathpritam" target="_blank" rel="noopener noreferrer" class="contact-link">
-            <span>LinkedIn</span>
-            <span class="link-placeholder">linkedin.com/in/debnathpritam</span>
-          </a>
-          <a href="https://github.com/INFINITYPR1" target="_blank" rel="noopener noreferrer" class="contact-link">
-            <span>GitHub</span>
-            <span class="link-placeholder">github.com/INFINITYPR1</span>
-          </a>
-        </div>
+        <article class="project">
+          <header>
+            <h3><span class="step">1</span>Workflow automation with n8n</h3>
+            <p class="state">Hobby, ongoing</p>
+          </header>
+          <p>
+            I use n8n to connect services and add AI steps in between. My first real workflow is a
+            Gmail reply assistant: a new email comes in, a language model reads it and drafts a
+            possible answer, and I decide whether it gets sent. The AI suggests; I stay in charge.
+          </p>
+          <figure class="flow" aria-label="How the Gmail reply workflow runs">
+<pre>new email ──▶ AI reads it ──▶ draft reply ──▶ I review ──▶ send</pre>
+          </figure>
+          <p>
+            What I'm learning: how triggers and APIs let separate services talk to each other,
+            and where AI is genuinely useful in everyday work versus where a person should
+            still decide.
+          </p>
+          <p class="stack">n8n, Gmail API, AI nodes</p>
+        </article>
+
+        <article class="project">
+          <header>
+            <h3><span class="step">2</span>Infinity, a personal AI assistant</h3>
+            <p class="state">Learning project, ongoing</p>
+          </header>
+          <p>
+            I started Infinity because using ChatGPT every day made me want to know how a chatbot
+            is actually put together. So I'm building one: a frontend, a backend that handles the
+            conversation, and language models behind it, either through OpenAI's API or running
+            locally with Ollama.
+          </p>
+          <figure class="flow" aria-label="How Infinity is structured">
+<pre>you ──▶ frontend ──▶ backend ──┬──▶ OpenAI API
+                               └──▶ Ollama (local)</pre>
+          </figure>
+          <p>
+            To be clear: Infinity doesn't do anything a commercial assistant can't. Its value is
+            what building it teaches me, like how input gets processed before it reaches a model,
+            how the frontend and backend communicate, and how to swap one model for another
+            without the rest of the system noticing.
+          </p>
+          <p class="stack">OpenAI API, Ollama, frontend/backend architecture</p>
+        </article>
+
+        <article class="project project-deep">
+          <header>
+            <h3><span class="step">3</span>Understanding the foundations</h3>
+            <p class="state">Long-term</p>
+          </header>
+          <p>
+            This is the part that interests me most. The first two projects treat a language model
+            as a black box: text goes in, text comes out. I want to open the box.
+          </p>
+          <p>The questions I keep coming back to:</p>
+          <ul class="questions">
+            <li>How does a neural network learn a pattern, and where does that pattern live
+              once it has been learned?</li>
+            <li>What is a "representation", and how does a model build one out of nothing
+              but numbers and gradients?</li>
+            <li>How do simple mathematical steps add up to behaviour that looks intelligent?</li>
+            <li>If computation can produce something that looks like understanding, what does
+              that say about intelligence, and is consciousness a question computation can even
+              reach?</li>
+          </ul>
+          <p>
+            Right now that means teaching myself: the mathematics behind machine learning, how
+            neural networks work internally, and small experiments to check that I actually
+            understand an idea instead of just having read about it. My degree covers these
+            topics properly around the fifth semester. I'd rather not wait that long.
+          </p>
+          <p>
+            I'm not doing professional research or training models from scratch. This is a
+            direction, and the reason I chose Informatik in the first place.
+          </p>
+        </article>
+
+        <p class="more">More code on <a href="https://github.com/INFINITYPR1" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+      </div>
+    </section>
+
+    <section class="block wrap" id="now">
+      <h2>Now</h2>
+      <div class="body">
+        <p class="updated">Updated December 2026</p>
+        <ul class="plain">
+          <li>Getting through my first semester and the exams that come with it.</li>
+          <li>Building more n8n workflows, starting with the Gmail reply assistant.</li>
+          <li>Teaching myself the maths behind neural networks.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block wrap" id="toolbox">
+      <h2>Toolbox</h2>
+      <div class="body">
+        <dl class="pairs">
+          <dt>I write</dt>
+          <dd>Python, C, C++, SQL</dd>
+          <dt>I build with</dt>
+          <dd>OpenAI API, Ollama, n8n</dd>
+          <dt>I'm learning</dt>
+          <dd>Machine learning foundations, neural networks, software architecture</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block wrap" id="offline">
+      <h2>Offline</h2>
+      <div class="body">
+        <p>
+          Cars, mostly for the engineering. Computers as physical machines, not just screens.
+          Training regularly, because desk days are long. And philosophy, especially questions
+          about the mind and what it means to know something, which keep bending back toward AI.
+        </p>
+      </div>
+    </section>
+
+    <section class="block wrap" id="contact">
+      <h2>Contact</h2>
+      <div class="body">
+        <p>
+          I'm open to learning opportunities, projects to collaborate on and good conversations
+          about AI. Email is the best way to reach me.
+        </p>
+        <ul class="links">
+          <li>
+            <a id="mailLink" href="#contact" data-user="pritamdebnath13845" data-domain="gmail.com">
+              <noscript>pritamdebnath13845 [at] gmail.com</noscript>
+              <span class="js-only">Email</span>
+            </a>
+          </li>
+          <li><a href="https://www.linkedin.com/in/debnathpritam" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/INFINITYPR1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>
-        I am still learning, experimenting and building. This website is a snapshot of where I
-        come from, what I am working on today and the direction in which I want to grow.
-      </p>
-      <p class="footer-meta">Pritam Debnath &middot; pritamdebnath.com</p>
-    </div>
+  <footer class="foot wrap">
+    <p>© <span id="year">2026</span> Pritam Debnath, Kiel.</p>
+    <p class="hint">Press <kbd>X</kbd> to see the page's skeleton.</p>
   </footer>
 
   <script src="script.js"></script>
